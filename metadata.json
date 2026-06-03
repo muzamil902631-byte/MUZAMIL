@@ -1,0 +1,6 @@
+{
+  "name": "Pakcamera",
+  "description": "World camera explorer with high-definition mock live footage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
